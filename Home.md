@@ -1,6 +1,6 @@
 TERMS OF USE & PRIVACY POLICY
 
-COLORFIT attaches great importance to the protection of user information, sometimes we need some information to provide better service for you, this privacy statement explains the collection and use of the data. If you choose to use COLORFIT, it means that you acknowledge and accept the terms of the existing content and probably updating content.
+G-Studio attaches great importance to the protection of user information, sometimes we need some information to provide better service for you, this privacy statement explains the collection and use of the data. If you choose to use G-Studio, it means that you acknowledge and accept the terms of the existing content and probably updating content.
 
 1) Mobile phone adapter and management function
 
