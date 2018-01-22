@@ -29,4 +29,11 @@ G-Studio do not bear any legal responsibility towards the following matters :
 G-Studio will occasionally update this privacy statement. We will publish changes in the content of the release of the privacy statement on the web page.
 G-Studio will always commit to fully protect the user information, and provide better experience and service for you.
 
+6) Advertising
+
+Our FREE apps which have all question for free may have ads.
+
+We may from time to time promote other apps of the company within our apps. We use admob ads, 
+
+Question
 Have any question, you can contact us: hanoi3089@gmail.com
