@@ -10,7 +10,7 @@ We allow users to contact us if they have support questions about use of our mob
 
 We do not knowingly collect or use any Personal Information from children under the age of 13. To the extent we feel that any of our Websites/Apps are directed to children under the age of 13, we will not collect Personal Information from users of those Websites/Apps. 
 
-If you are a parent of a child under 13 years of age and you believe your child has provided us with Personal Information, please contact us at rmsgamesforkidsseller@gmail.com and we will delete the information from our system. 
+If you are a parent of a child under 13 years of age and you believe your child has provided us with Personal Information, please contact us at hanoi3089@gmail.com and we will delete the information from our system. 
 
 We may collect Non-personal Information, such as a device ID or other persistent identifier linked to the device or computer, which may be used by a child to play our Websites/Apps. The data collected will be anonymous and not tied to any Personal Information. In addition, this data will be used solely for internal purposes such as personalization of content, security, and contextual (not behavioral) advertising. 
 
